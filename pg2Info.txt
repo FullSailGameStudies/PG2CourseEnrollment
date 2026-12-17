@@ -1,7 +1,7 @@
-# PREFIX: pg2-2612-
-# TEMPLATE: PG2StudentRepo26.12
-# MONTHLY_CODE: 9ccd54c508aeae4b81bbbf640d2947368595fd1b6a068bb4bcf1820f39a2e3d9
-# MAX_REPOS: 120
+# PREFIX: pg2-2701-
+# TEMPLATE: PG2StudentRepo27.01
+# MONTHLY_CODE: 8abedca73b127456a01467a7dcf07100cfd5b52ccfc4f8c79ab5f98c777a38f8
+# MAX_REPOS: 130
 
 
 # NOTE: if updating the template repo, then you must add it to the list of selected repos for the bot (don't forget to click the "Save" button)
